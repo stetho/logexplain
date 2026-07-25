@@ -1,0 +1,12 @@
+[project]
+name = "logexplain"
+version = "0.1.0"
+description = "Plain-English explanations for notable log entries, backed by a local signature library with LLM fallback"
+requires-python = ">=3.10"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
